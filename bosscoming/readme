@@ -4,7 +4,9 @@
 
 工作电脑上总有些窗口不想被路过的人顺手看见。最小化不够——窗口还压在任务栏上，鼠标一划过去预览就弹出来，托盘里那个小图标也还挂着。BossComing 做的是让它彻底消失：窗口从桌面收起、任务栏不显示、Alt+Tab 里不出现、托盘图标一起收掉。
 
-![主界面](https://aka.doubaocdn.com/s/u2hDzvULLJ)
+![BossComing 主界面](docs/main.png)
+
+> 截图放在仓库的 `docs/main.png`，README 用相对路径引用，Gitee 才能正常显示。外部图床链接（含豆包 CDN）在 Gitee 上经常加载不出来。
 
 ## 主要特性
 
