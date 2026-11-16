@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "url": "https://gitee.com/Rodor/update/releases/download/v1.0.1/BossComingTool.exe",
+  "page": "",
+  "notes": "修复窗口还原乱序、部分程序藏不掉的问题；新增检查更新红点与「跳过此版本」。",
+  "force": "0"
+}
