@@ -6,13 +6,13 @@
   "bubble": "1",
   "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "showSeconds": "8",
-  "intervalSeconds": "30",
+  "intervalSeconds": "5",
   "popup": "1",
   "popupTrigger": "interval",
   "popupTitle": "测试滑窗",
   "popupText": "这是右下角滑窗的正文。带图的时候窗高 330，图片占 340x150；不带图窗高 160。",
   "imageUrl": "",
   "popupSeconds": "15",
-  "popupIntervalSeconds": "300"
+  "popupIntervalSeconds": "15"
 }
 
