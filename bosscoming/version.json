@@ -1,11 +1,9 @@
 {
   "version": "1.1.1",
   "url": "https://gitee.com/rodor/update/releases/download/v1.1.1/BossComing%201.1.1.exe",
-  "notes": 
-  "1. 新增切换键：按顺序置顶已添加的窗口，支持切换时最大化；
-  2. 修复还原后个别窗口跑到最前；
-  3. 状态栏新增立即注册入口",
+  "notes": "1. 新增切换键：按顺序置顶已添加的窗口，支持切换时最大化；\n2. 修复还原后个别窗口跑到最前；\n3. 状态栏新增立即注册入口。",
   "page": "",
-  "force": 0,
-  "notesEn": ""
+  "force": "0",
+  "notesEn": "1. New switch key: cycles the added windows in order, optional maximize on switch;\n2. Fixed some windows jumping to front after restore;\n3. Added a Register entry on the status bar."
 }
+
