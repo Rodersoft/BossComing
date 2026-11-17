@@ -1,9 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://gitee.com/rodor/update/releases/download/v1.0.3/BossComing.exe",
-  "page": "",
-  "notes": "  修复窗口还原乱序、
-  部分程序藏不掉的问题；
-  新增检查更新红点与「跳过此版本」。 ",
-  "force": "0"
+  "version": "1.0.4",
+  "url": "https://gitee.com/Rodor/update/releases/download/v1.0.4/BossComing.exe",
+  "notes": "1. 新增切换键：按顺序置顶已添加的窗口，支持切换时最大化；2. 修复还原后个别窗口跑到最前；3. 状态栏新增立即注册入口",
+  "page": "https://gitee.com/Rodor/update",
+  "force": false
 }
