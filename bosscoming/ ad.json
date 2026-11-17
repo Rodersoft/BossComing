@@ -1,20 +1,18 @@
 {
   "enabled": "1",
-
   "bar": "1",
-  "text": "BossComing 专业版 9.9 元/年 · 39.9 元永久，微信 rodersoft 咨询",
-  "url": "https://gitee.com/Rodor/update",
-
-  "bubble": "0",
-  "bubbleText": "限时活动：39.9 元永久授权，前 50 名赠送一次换机补发",
+  "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
+  "url": "https://gitee.com/rodor/update",
+  "bubble": "1",
+  "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "showSeconds": "8",
-  "intervalSeconds": "1800",
-
-  "popup": "0",
-  "popupTrigger": "startup",
-  "popupTitle": "BossComing",
-  "popupText": "39.9 元永久授权，点下方按钮查看详情",
+  "intervalSeconds": "30",
+  "popup": "1",
+  "popupTrigger": "interval",
+  "popupTitle": "测试滑窗",
+  "popupText": "这是右下角滑窗的正文。带图的时候窗高 330，图片占 340x150；不带图窗高 160。",
   "imageUrl": "",
-  "popupSeconds": "10",
-  "popupIntervalSeconds": "86400"
+  "popupSeconds": "15",
+  "popupIntervalSeconds": "300"
 }
+
