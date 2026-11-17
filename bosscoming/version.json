@@ -1,12 +1,23 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "url": "https://gitee.com/rodor/update/releases/download/v1.1.1/BossComing%201.1.1.exe",
   "notes": "1. 新增切换键：按顺序置顶已添加的窗口，支持切换时最大化；
-2. 修复还原后个别窗口跑到最前；
-3. 状态栏新增立即注册入口。",
+  2. 修复还原后个别窗口跑到最前；
+  3. 状态栏新增立即注册入口。",
   "page": "",
   "force": "0",
   "notesEn": "1. New switch key: cycles the added windows in order, optional maximize on switch;
-2. Fixed some windows jumping to front after restore;
-3. Added a Register entry on the status bar."
+  2. Fixed some windows jumping to front after restore;
+  3. Added a Register entry on the status bar."
 }
+
+====================================================================
+字段说明（version.json，全部写在上方，这里只是备注）
+====================================================================
+version     云端最新版本号，三位数字。只有大于本地版本才会提示，相等或更小一律不提示。
+url         下载地址，必填。留空则整个更新检查直接放弃，什么都不会弹。
+notes       中文更新说明。要换行必须写真实回车，写反斜杠 n 会原样显示成两个字符。
+page        跳转页地址。填了它，点下载按钮打开这个页面；留空才用上面的 url。
+force       1 或 true = 强提示：弹窗没有关闭按钮、按 Esc 无效、只有前往下载，但不会强迫升级。
+            0 = 普通提示：可以点跳过此版本，跳过会记住这个版本号，之后不再提示。
+notesEn     英文界面的更新说明。留空则英文界面也显示 notes。
