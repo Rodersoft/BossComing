@@ -1,0 +1,20 @@
+{
+  "enabled": "1",
+
+  "bar": "1",
+  "text": "BossComing 专业版 9.9 元/年 · 39.9 元永久，微信 rodersoft 咨询",
+  "url": "https://gitee.com/Rodor/update",
+
+  "bubble": "0",
+  "bubbleText": "限时活动：39.9 元永久授权，前 50 名赠送一次换机补发",
+  "showSeconds": "8",
+  "intervalSeconds": "1800",
+
+  "popup": "0",
+  "popupTrigger": "startup",
+  "popupTitle": "BossComing",
+  "popupText": "39.9 元永久授权，点下方按钮查看详情",
+  "imageUrl": "",
+  "popupSeconds": "10",
+  "popupIntervalSeconds": "86400"
+}
