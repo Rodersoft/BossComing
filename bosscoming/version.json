@@ -3,5 +3,6 @@
   "url": "https://gitee.com/Rodor/update/releases/download/v1.0.4/BossComing.exe",
   "notes": "1. 新增切换键：按顺序置顶已添加的窗口，支持切换时最大化；2. 修复还原后个别窗口跑到最前；3. 状态栏新增立即注册入口",
   "page": "https://gitee.com/Rodor/update",
-  "force": false
+  "force": 0,
+  "notesEn": "1. New switch key: cycles added windows to the front in order, with optional maximize on switch. 2. Fixed a few windows jumping to the front after restoring. 3. Register Now added to the status bar."
 }
