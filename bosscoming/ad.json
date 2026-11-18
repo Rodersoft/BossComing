@@ -28,8 +28,8 @@
   "midImgUrl": "https://gitee.com/rodor/update/blob/master/bosscoming/img/logo.png",
   "midFontSize": "",
   "midBonus": "1",
-  "midBonusDays": "7",
-  "midBonusMaxPerDay": "10",
+  "midBonusDays": "1",
+  "midBonusMaxPerDay": "101",
   "midBonusTotalMax": "30",
   "midBonusTag": "test-001"
 }
