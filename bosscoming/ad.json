@@ -2,7 +2,7 @@
   "enabled": "1",
   "bar": "1",
   "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
-  "url": "https://zhuanlan.zhihu.com/p/159463191",
+  "url": "",
   "bubble": "1",
   "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "showSeconds": "2",
