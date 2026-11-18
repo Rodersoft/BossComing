@@ -2,11 +2,11 @@
   "enabled": "1",
 
   "bar": "1",
-  "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
-  "url": "https://gitee.com/rodor/update",
+  "text": "测试广告位招租",
+  "url": "",
 
   "bubble": "1",
-  "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
+  "bubbleText": "测试广告位",
   "showSeconds": "8",
   "intervalSeconds": "1800",
 
@@ -19,8 +19,8 @@
   "popupIntervalSeconds": "300",
 
   "reg": "1",
-  "priceText": "9.9 元 / 年　｜　49 元永久使用",
-  "contactText": "联系客服微信或邮箱 rodersoft@163.com 进行注册"
+  "priceText": "限时特惠39.9元永久使用",
+  "contactText": "联 进行注册"
 }
 
 ====================================================================
