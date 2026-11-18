@@ -29,7 +29,7 @@
   "midFontSize": "",
   "midBonus": "1",
   "midBonusDays": "1",
-  "midBonusMaxPerDay": "101",
+  "midBonusMaxPerDay": "15",
   "midBonusTotalMax": "30",
   "midBonusTag": "test-001"
 }
