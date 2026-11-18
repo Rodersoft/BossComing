@@ -11,7 +11,7 @@
   "popupTrigger": "startup",
   "popupTitle": "测试滑窗",
   "popupText": "这是右下角滑窗的正文。带图的时候窗高 330，图片占 340x150；不带图窗高 160。",
-  "imageUrl": "https://zhuanlan.zhihu.com/p/159463191",
+  "imageUrl": "https://gitee.com/Rodor/update/raw/master/bosscoming/img/pop.png",
   "popupSeconds": "15",
   "popupIntervalSeconds": "300"
 }
