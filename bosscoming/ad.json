@@ -4,35 +4,36 @@
 
   "bar": "1",
   "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
-  "url": "",
+  "url": "https://gitee.com/rodor/update",
 
   "bubble": "1",
-  "bubbleText": "测试气  泡：这是一条托盘通知，8 秒后自己消失",
+  "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "showSeconds": "8",
   "intervalSeconds": "1800",
 
   "popup": "1",
   "popupTrigger": "startup",
   "popupTitle": "测试滑窗",
-  "popupText": "这是右下角  滑窗的正文。带图的时候窗高 330，图片占 340x150；不带图窗高 160。",
+  "popupText": "这是右下角滑窗的正文。带图的时候窗高 330，图片占 340x150；不带图窗高 160。",
+  "popupUrl": "",
   "imageUrl": "",
   "popupSeconds": "15",
   "popupIntervalSeconds": "300",
 
   "reg": "1",
-  "priceText": "促  销 11 元 / 年　｜　39 元永久使用",
-  "contactText": "联系   客服微信或邮箱我去soft@163.com 进行注册",
+  "priceText": "促销 9.9 元 / 年　｜　39 元永久使用",
+  "contactText": "联系客服微信或邮箱 rodersoft@163.com 进行注册",
 
   "mid": "1",
-  "midText": "BossC   oming 永久版 39 元，点   这里购     买",
+  "midText": "BossComing 永久版 39 元，点这里购买",
   "midUrl": "https://你的购买页",
   "midImgUrl": "",
   "midFontSize": "",
   "midBonus": "1",
   "midBonusDays": "7",
-  "midBonusMaxPerDay": "8",
+  "midBonusMaxPerDay": "1",
   "midBonusTotalMax": "30",
-  "midBonusTag": "12"
+  "midBonusTag": ""
 }
 
 ====================================================================
@@ -94,7 +95,7 @@ json 里就算写了 qrPayUrl / qrAlipayUrl / qrWxUrl 也会被忽略，日志�
 默认不显示，mid 写 1 且 midText 有内容才出现；midText 清空或 mid 写 0 就立刻收起来。
 mid                  1 开 0 关。不写默认关。
 midText              卡片里的文字。这块很窄（约 150 像素宽），自动换行，建议 30 个汉字以内。
-midUrl               点这张卡跳转的地址。留空则回落到第一段的 url。
+midUrl               点这张卡跳转的地址。留空 = 点了不跳，不会借第一段 bar 的 url。
 midImgUrl            卡片配图，填 http 地址。有图时自动排成"上图下文"，图高按卡片宽度自适应。
 midFontSize          卡片文字字号，7 到 14，建议 8-10。留空或写 0 = 用界面默认字号。
                      字号调大文字更抢眼但换行更碎，这块只有约 150 像素宽，9 号一般刚好。
