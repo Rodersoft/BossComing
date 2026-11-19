@@ -3,17 +3,17 @@
   "adPollMinutes": "30",
 
   "bar": "1",
-  "text": "凄凄切切测试广告位：底部文字在这行，点一下会打开你配的 url",
+  "text": "凄我去饿我去额前恶趣味全额凄切切测试广告位：底部文字在这行，点一下会打开你配的 url",
   "textEn": "",
   "url": "https://gitee.com/rodor/update/blob/master/bosscoming/index.html",
 
-  "bubble": "0",
+  "bubble": "1",
   "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "bubbleTextEn": "",
   "showSeconds": "8",
   "intervalSeconds": "1800",
 
-  "popup": "0",
+  "popup": "1",
   "popupTrigger": "startup",
   "popupTitle": "测试滑窗",
   "popupTitleEn": "",
@@ -24,14 +24,14 @@
   "popupSeconds": "15",
   "popupIntervalSeconds": "300",
 
-  "reg": "0",
-  "priceText": "促销 9.9 元 / 年　｜　39 元永久使用",
+  "reg": "1",
+  "priceText": "促销去问问 9.9 元 / 年　｜　39 元永久使用",
   "priceTextEn": "",
   "contactText": "",
   "contactTextEn": "",
 
   "mid": "1",
-  "midText": "强强强强带    去  问驱蚊器去问不去问去问驱蚊器恶气恶趣味恶企鹅企鹅恶",
+  "midText": "去问驱蚊器请去问驱蚊器恶气恶趣味恶企鹅企鹅恶",
   "midTextEn": "",
   "midUrl": "",
   "midImgUrl": "",
