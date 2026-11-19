@@ -5,7 +5,7 @@
   "bar": "1",
   "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
   "textEn": "",
-  "url": "https://gitee.com/rodor/update",
+  "url": "https://gitee.com/rodor/update/blob/master/bosscoming/index.html",
 
   "bubble": "0",
   "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
@@ -33,7 +33,7 @@
   "mid": "1",
   "midText": "BossComing 永久版 39 元，点这里购买",
   "midTextEn": "",
-  "midUrl": "https://你的购买页",
+  "midUrl": "https://gitee.com/rodor/update/blob/master/bosscoming/index.html",
   "midImgUrl": "",
   "midFontSize": "",
   "midBonus": "1",
