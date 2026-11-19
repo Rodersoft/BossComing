@@ -37,8 +37,8 @@
   "midImgUrl": "",
   "midFontSize": "",
   "midBonus": "1",
-  "midBonusDays": "7",
-  "midBonusMaxPerDay": "1",
+  "midBonusDays": "1",
+  "midBonusMaxPerDay": "5",
   "midBonusTotalMax": "30",
   "midBonusTag": ""
 }
