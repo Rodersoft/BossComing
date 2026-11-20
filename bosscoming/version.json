@@ -9,5 +9,10 @@
 6. 界面里的公告与活动文案支持远程更新，改内容不用重新下载安装。",
   "page": "https://gitee.com/rodor/update/releases",
   "force": "0",
-  "notesEn": ""
+  "notesEn": "1. Clearer update prompt: when a new version is detected, the dialog shows both your current version and the latest version, and one click takes you to the download.
+2. Easier downloads: the app links straight to the installer first, and falls back to the web download page if the direct link is unavailable, so you never end up on a blank page.
+3. No more mix-ups with several versions: if a newer build sits in the same folder, the app starts it automatically instead of launching an older file.
+4. A single auto-start entry: duplicate or stale auto-start entries are cleaned up, so start-up stays quiet with no extra empty process.
+5. More accurate window switching: the switch key only cycles through windows you actually have open, with no blank windows popping up, and restored windows stay where they belong instead of jumping to the front.
+6. Announcements and promotional copy in the UI can be updated remotely, so text changes no longer require a new download."
 }
