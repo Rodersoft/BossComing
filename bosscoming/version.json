@@ -1,5 +1,5 @@
 {
-  "version": "1.9.8",
+  "version": "1.5.8",
   "url": "https://gitee.com/rodor/update/releases/download/v1.5.8/BossComing%201.5.8.exe",
   "notes": "1. 新增版本水位：低版本不允许直接运行，同目录有新版会自动转启，没有新版则提示后退出；
 2. 拦截弹窗重做，显示当前版本与最低可用版本，可直接去下载新版；
