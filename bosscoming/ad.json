@@ -1,5 +1,6 @@
 {
   "enabled": "1",
+  "revoked": [],
   "adPollMinutes": "30",
 
   "bar": "0",
@@ -40,5 +41,6 @@
   "midBonusDays": "1",
   "midBonusMaxPerDay": "5",
   "midBonusTotalMax": "30",
-  "midBonusTag": ""
+  "midBonusTag": "",
+  
 }
