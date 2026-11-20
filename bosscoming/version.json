@@ -1,16 +1,13 @@
 {
   "version": "1.5.8",
   "url": "https://gitee.com/rodor/update/releases/download/v1.5.8/BossComing%201.5.8.exe",
-  "notes": "1. 新增版本水位：低版本不允许直接运行，同目录有新版会自动转启，没有新版则提示后退出；
-2. 拦截弹窗重做，显示当前版本与最低可用版本，可直接去下载新版；
-3. 下载地址改为 url 优先，url 为空或打不开时自动退回 page；
-4. 自启动项自动归一，只保留指向当前 exe 的一条；
-5. 切换键不再唤出没开着的窗口，还原后窗口不再往前跳。",
+  "notes": "1. 更新提示更清楚：检测到新版本时，直接显示你当前的版本号和最新版本号，点一下就能去下载。
+2. 下载更省事：优先直连安装包，直达链接失效时自动换成网页下载页，不会点出一个打不开的空白页。
+3. 多版本共存不再出岔子：同目录里存在更新的版本时，会自动用新版本启动，不会因为点到旧文件而发现功能不好用。
+4. 开机自启只留一条：修掉重复自启、指向已删除文件的旧自启项，开机不再多弹一个空进程。
+5. 切换键更准：只切到你确实开着的窗口，不再莫名弹出空白窗口；还原之后窗口也不会自己跳到最前面。
+6. 界面里的公告与活动文案支持远程更新，改内容不用重新下载安装。",
   "page": "https://gitee.com/rodor/update/releases",
   "force": "0",
-  "notesEn": "1. Version watermark: older builds no longer run directly; a newer exe in the same folder is launched instead, otherwise a notice is shown and the app exits;
-2. The block dialog is redesigned and shows both current and minimum allowed versions, with a direct link to the download;
-3. Download link now prefers url and falls back to page when url is empty or unreachable;
-4. Auto-start entries are normalized to a single entry pointing at the current exe;
-5. The switch key no longer brings up windows that were not open, and restored windows stay behind."
+  "notesEn": ""
 }
