@@ -1,21 +1,16 @@
 {
-  "version": "1.3.2",
-  "url": "https://gitee.com/rodor/update/releases/download/v1.3.2/BossComing%201.3.2.exe",
-  "notes": "1.修复已知Bug",
+  "version": "1.5.8",
+  "url": "https://gitee.com/rodor/update/releases/download/v1.5.8/BossComing%201.5.8.exe",
+  "notes": "1. 新增版本水位：低版本不再允许直接运行，同目录有新版会自动转启，没有新版则提示后退出；
+2. 拦截弹窗重做，显示当前版本与最低可用版本，可直接去下载新版；
+3. 下载地址改为 url 优先，url 为空或打不开时自动退回 page；
+4. 自启动项自动归一，只保留指向当前 exe 的一条；
+5. 切换键不再唤出没开着的窗口，还原后窗口不再往前跳。",
   "page": "",
   "force": "0",
-  "notesEn": "1. New switch key: cycles the added windows in order, optional maximize on switch;
-  2. Fixed some windows jumping to front after restore;
-  3. Added a Register entry on the status bar."
+  "notesEn": "1. Version watermark: older builds no longer run directly; a newer exe in the same folder is launched instead, otherwise a notice is shown and the app exits;
+2. The block dialog is redesigned and shows both current and minimum allowed versions, with a direct link to the download;
+3. Download link now prefers url and falls back to page when url is empty or unreachable;
+4. Auto-start entries are normalized to a single entry pointing at the current exe;
+5. The switch key no longer brings up windows that were not open, and restored windows stay behind."
 }
-
-====================================================================
-字段说明（version.json，全部写在上方，这里只是备注）
-====================================================================
-version     云端最新版本号，三位数字。只有大于本地版本才会提示，相等或更小一律不提示。
-url         下载地址，必填。留空则整个更新检查直接放弃，什么都不会弹。
-notes       中文更新说明。要换行必须写真实回车，写反斜杠 n 会原样显示成两个字符。
-page        跳转页地址。填了它，点下载按钮打开这个页面；留空才用上面的 url。
-force       1 或 true = 强提示：弹窗没有关闭按钮、按 Esc 无效、只有前往下载，但不会强迫升级。
-            0 = 普通提示：可以点跳过此版本，跳过会记住这个版本号，之后不再提示。
-notesEn     英文界面的更新说明。留空则英文界面也显示 notes。
