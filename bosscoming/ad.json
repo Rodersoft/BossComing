@@ -2,18 +2,18 @@
   "enabled": "1",
   "adPollMinutes": "30",
 
-  "bar": "1",
+  "bar": "0",
   "text": "测试广告位：底部文字在这行，点一下会打开你配的 url",
   "textEn": "",
   "url": "https://gitee.com/rodor/update/releases",
 
-  "bubble": "1",
+  "bubble": "0",
   "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
   "bubbleTextEn": "",
   "showSeconds": "8",
   "intervalSeconds": "1800",
 
-  "popup": "1",
+  "popup": "0",
   "popupTrigger": "startup",
   "popupTitle": "测试滑窗",
   "popupTitleEn": "",
@@ -25,12 +25,12 @@
   "popupIntervalSeconds": "300",
 
   "reg": "1",
-  "priceText": "促销  9.9 元 / 年　｜　39 元永久使用",
+  "priceText": "促销    9.9 元 / 年　｜　39 元永久使用",
   "priceTextEn": "",
   "contactText": "",
   "contactTextEn": "",
 
-  "mid": "1",
+  "mid": "0",
   "midText": "测试卡片：点这张卡可以领 1 天试用，换图填 midImgUrl。",
   "midTextEn": "",
   "midUrl": "https://gitee.com/rodor/update/releases",
