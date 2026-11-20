@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "url": "https://gitee.com/rodor/update/releases/download/v1.5.8/BossComing%201.6.0.exe",
+  "version": "1.6.1",
+  "url": "https://gitee.com/rodor/update/releases/download/v1.5.8/BossComing%201.6.1.exe",
   "notes": "1. 更新提示更清楚：检测到新版本时，直接显示你当前的版本号和最新版本号，点一下就能去下载。
 2. 下载更省事：优先直连安装包，直达链接失效时自动换成网页下载页，不会点出一个打不开的空白页。
 3. 多版本共存不再出岔子：同目录里存在更新的版本时，会自动用新版本启动，不会因为点到旧文件而发现功能不好用。
