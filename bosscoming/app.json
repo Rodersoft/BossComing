@@ -1,0 +1,59 @@
+  {
+  "schema": "1",
+  "version": {
+    "version": "1.7.0",
+    "url": "https://gitee.com/rodor/update/releases/download/v1.7.0/BossComing%201.7.0.exe",
+    "page": "https://gitee.com/rodor/update/releases",
+    "force": "0",
+    "notes": "1. 新增“帮助 → 我要留言”：在软件里直接写留言发给我，自动带上版本号、机器码和授权状态，方便核对订单和补发授权，不用再手动复制一堆信息。\n2. 还原更顺：多个窗口还原时不再一个接一个闪出来，也不再显示完成后重新排一遍次序，整体一次性到位。\n3. 授权状态同步：授权状态跟随远端记录，联网核对过一次后，之后没有网络也保持一致。",
+    "notesEn": "1. New: Help > Leave a message. Write it inside the app and it reaches me directly, with version, machine code and licence status attached, so orders and licence re-issues are easy to trace.\n2. Smoother restore: several windows come back in one go, without flashing one by one or being re-stacked afterwards.\n3. Licence status sync: the status follows the remote record and stays consistent without a network once checked online."
+  },
+
+  "ad": {
+    "enabled": "1",
+    "revoked": [],
+    "adPollMinutes": "30",
+
+    "bar": "1",
+    "text": "需求定制、意见建议、软件问题,请点击帮助-我要留言或微信邮箱留言，感谢您的反馈。",
+    "textEn": "",
+    "url": "",
+
+    "bubble": "0",
+    "bubbleText": "测试气泡：这是一条托盘通知，8 秒后自己消失",
+    "bubbleTextEn": "",
+    "showSeconds": "8",
+    "intervalSeconds": "1800",
+
+    "popup": "0",
+    "popupTrigger": "startup",
+    "popupTitle": "测试滑窗",
+    "popupTitleEn": "",
+    "popupText": "测试滑窗：右下角弹出，15 秒后自己收起，点一下打开 popupUrl。",
+    "popupTextEn": "",
+    "popupUrl": "https://bosscoming.netlify.app/",
+    "imageUrl": "",
+    "popupSeconds": "15",
+    "popupIntervalSeconds": "300",
+
+    "reg": "1",
+    "priceText": "促销    9.9 元 / 年　｜　39 元永久使用",
+    "priceTextEn": "",
+    "contactText": "",
+    "contactTextEn": "",
+    
+    "mid": "0",
+    "midText": "测试卡片：点这张卡可以领 1 天试用，换图填 midImgUrl。",
+    "midTextEn": "",
+    "midUrl": "https://bosscoming.netlify.app/",
+    "midImgUrl": "",
+    "midFontSize": "",
+    "midBonus": "1",
+    "midBonusDays": "1",
+    "midBonusMaxPerDay": "5",
+    "midBonusTotalMax": "30",
+    "midBonusTag": "",
+    "smtpPass": ""
+  }
+}
+
