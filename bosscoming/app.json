@@ -15,7 +15,7 @@
 
   "ad": {
     "enabled": "1",
-    "revoked": [],
+    "revoked": [7C7C5A2E，],
     "adPollMinutes": "30",
 
     "bar": "1",
