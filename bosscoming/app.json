@@ -1,8 +1,8 @@
   {
   "schema": "1",
   "version": {
-    "version": "1.7.0",
-    "url": "https://gitee.com/rodor/update/releases/download/v1.7.0/BossComing%201.7.0.exe",
+    "version": "1.7.1",
+    "url": "https://gitee.com/rodor/update/releases/download/latest/BossComing.exe",
     "page": "https://gitee.com/rodor/update/releases",
     "force": "0",
     "notes": "1. 新增“帮助 → 我要留言”：在软件里直接写留言发给我，自动带上版本号、机器码和授权状态，方便核对订单和补发授权，不用再手动复制一堆信息。\n2. 还原更顺：多个窗口还原时不再一个接一个闪出来，也不再显示完成后重新排一遍次序，整体一次性到位。\n3. 授权状态同步：授权状态跟随远端记录，联网核对过一次后，之后没有网络也保持一致。",
