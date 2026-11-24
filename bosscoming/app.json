@@ -5,8 +5,12 @@
     "url": "https://gitee.com/rodor/update/releases/download/latest/BossComing.exe",
     "page": "https://gitee.com/rodor/update/releases",
     "force": "0",
-    "notes": "1. 新增“帮助 → 我要留言”：在软件里直接写留言发给我，自动带上版本号、机器码和授权状态，方便核对订单和补发授权，不用再手动复制一堆信息。\n2. 还原更顺：多个窗口还原时不再一个接一个闪出来，也不再显示完成后重新排一遍次序，整体一次性到位。\n3. 授权状态同步：授权状态跟随远端记录，联网核对过一次后，之后没有网络也保持一致。",
-    "notesEn": "1. New: Help > Leave a message. Write it inside the app and it reaches me directly, with version, machine code and licence status attached, so orders and licence re-issues are easy to trace.\n2. Smoother restore: several windows come back in one go, without flashing one by one or being re-stacked afterwards.\n3. Licence status sync: the status follows the remote record and stays consistent without a network once checked online."
+    "notes": "1. 新增“帮助 → 我要留言”：在软件里直接写留言发给我，自动带上版本号、机器码和授权状态，方便核对订单和补发授权，不用再手动复制一堆信息。
+    2. 还原更顺：多个窗口还原时不再一个接一个闪出来，也不再显示完成后重新排一遍次序，整体一次性到位。
+    3. 授权状态同步：授权状态跟随远端记录，联网核对过一次后，之后没有网络也保持一致。",
+    "notesEn": "1. New: Help > Leave a message. Write it inside the app and it reaches me directly, with version, machine code and licence status attached, so orders and licence re-issues are easy to trace.
+    2. Smoother restore: several windows come back in one go, without flashing one by one or being re-stacked afterwards.
+    3. Licence status sync: the status follows the remote record and stays consistent without a network once checked online."
   },
 
   "ad": {
