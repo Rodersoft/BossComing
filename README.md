@@ -24,7 +24,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **仓库：** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-当前版本：**1.8.2**
+当前版本：**1.8.3**
 
 ## 功能
 
@@ -58,10 +58,6 @@ One hotkey hides every window you are working in; another brings them all back e
 
 下载后双击即可运行，可放在任意目录。首次打开，在主界面热键区点「隐藏」「还原」「切换」，按下想要的键组合即完成设置；鼠标键在下拉项里选。托盘图标右键可打开主界面、设置开机自启、切换语言、退出。设置改动即时生效并自动保存。
 
-## 授权
-
-免费下载使用，更多功能可选授权：**9.9 元 / 年（促销）** 或 **39 元永久**。禁止反编译、破解授权、二次分发或转售。
-
 ## 反馈
 
 软件内「帮助 → 我要留言」，或邮件 **rodersoft@163.com**。
@@ -80,7 +76,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **Repositories:** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-Current version: **1.8.2**
+Current version: **1.8.3**
 
 ## Features
 
@@ -113,10 +109,6 @@ Current version: **1.8.2**
 ## Usage
 
 Run the exe directly; it works from any folder. On first launch, click "Hide", "Restore" and "Switch" in the hotkey area and press the key combination you want; mouse buttons are picked from the dropdown. Right-click the tray icon to open the main window, enable start with Windows, switch language or exit. Changes apply immediately and are saved automatically.
-
-## License
-
-Free to download and use; optional license at **¥9.9/year** or **¥39 lifetime**. Reverse engineering, cracking the license, repackaging or reselling the app is not allowed.
 
 ## Feedback
 
