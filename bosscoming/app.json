@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "url": "https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe",
     "page": "https://gitee.com/Rodersoft/BossComing/releases",
     "force": "0",
-    "notes": "1. 当前进程列表右上角新增「隐藏后台进程」勾选框：勾上以后列表里只留真正有界面的软件，只在托盘后台跑的那些不再占位置。\\n2. 最小化的、缩到托盘的软件照常显示，不会漏。\\n3. 勾选状态会记住，下次打开还是上次的样子。",
-    "notesEn": "1. A new “Hide background apps” checkbox sits at the top right of the current-process list: tick it and only apps with a real interface stay listed, so tray-only background apps take no room. 2. Minimized and tray-resident apps still show up, so nothing you actually use goes missing. 3. The choice is remembered, so it comes back the same way next time."
+    "notes": "1. 新增免费版模式：联网确认后即可全功能使用，功能不降级、不弹到期提示。\\n2. 优化配置拉取与本地缓存衔接，启动后状态展示更及时。\\n3. 修复若干细节问题。",
+    "notesEn": "1. New free mode: once confirmed online, every feature stays available without an upgrade or expiry prompt. 2. Smoother config fetch backed by local cache, so the status shows up sooner at startup. 3. Miscellaneous fixes."
   },
   "ad": {
     "enabled": "1",
