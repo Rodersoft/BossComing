@@ -16,7 +16,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **官网：** [https://bosscoming.netlify.app/](https://bosscoming.netlify.app/)
 
-**直链：** [https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
+**Gitee：** [https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
 
 **GitHub 备用：** [https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe](https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe)
 
@@ -72,7 +72,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **Website:** [https://bosscoming.netlify.app/](https://bosscoming.netlify.app/)
 
-**Direct link:** [https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
+**Gitee:** [https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
 
 **GitHub mirror:** [https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe](https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe)
 
