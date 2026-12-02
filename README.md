@@ -24,7 +24,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **仓库：** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-当前版本：**1.8.3**
+当前版本：**1.8.4**
 
 ## 功能
 
@@ -76,7 +76,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **Repositories:** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-Current version: **1.8.3**
+Current version: **1.8.4**
 
 ## Features
 
