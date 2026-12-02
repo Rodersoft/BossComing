@@ -6,7 +6,7 @@ One hotkey hides every window you are working in; another brings them all back e
 
 
 
-![BossComing](bosscoming/index.png)
+![BossComing](bosscoming/index_1.8.4.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
