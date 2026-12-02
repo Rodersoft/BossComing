@@ -1,12 +1,12 @@
 {
   "schema": "1",
   "version": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "url": "https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe",
     "page": "https://gitee.com/Rodersoft/BossComing/releases",
     "force": "0",
-    "notes": "1. 新增免费版模式：联网确认后即可全功能使用，功能不降级、不弹到期提示。\\n2. 优化配置拉取与本地缓存衔接，启动后状态展示更及时。\\n3. 修复若干细节问题。",
-    "notesEn": "1. New free mode: once confirmed online, every feature stays available without an upgrade or expiry prompt. 2. Smoother config fetch backed by local cache, so the status shows up sooner at startup. 3. Miscellaneous fixes."
+    "notes": "1. 修复隐藏后同一软件又新开窗口不跟着隐藏的问题：微信、企业微信、钉钉、飞书这类多进程软件新弹出的窗口现在也会自动藏好。\\n2. 新弹出的窗口还没来得及显示标题时也能认出来并隐藏，不再漏掉。\\n3. 还原时按原来的顺序恢复，个别新增窗口会一并还原。\\n4. 修复若干细节问题。",
+    "notesEn": "1. Fixed a case where a newly opened window of the same app was left visible after hiding: multi-process apps such as WeChat, WeCom, DingTalk and Feishu now hide their new windows too. 2. A new window is recognised and hidden even before it has a title. 3. Restore follows the previous order and picks up newly added windows as well. 4. Miscellaneous fixes."
   },
   "ad": {
     "enabled": "1",
@@ -31,11 +31,6 @@
     "imageUrl": "",
     "popupSeconds": "15",
     "popupIntervalSeconds": "300",
-    "reg": "0",
-    "priceText": "促销    9.9 元 / 年　｜　39 元永久使用",
-    "priceTextEn": "",
-    "contactText": "",
-    "contactTextEn": "",
     "mid": "0",
     "midText": "测试卡片：点这张卡可以领 1 天试用，换图填 midImgUrl。",
     "midTextEn": "",
@@ -59,6 +54,11 @@
     "reportUrl": ""
   },
   "policy": {
-    "freeEnabled": true
+    "freeEnabled": "1",
+    "reg": "1",
+    "priceText": "促销    9.9 元 / 年　｜　39 元永久使用",
+    "priceTextEn": "",
+    "contactText": "",
+    "contactTextEn": ""
   }
 }
