@@ -5,8 +5,8 @@
     "url": "https://gitee.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe",
     "page": "https://gitee.com/Rodersoft/BossComing/releases",
     "force": "0",
-    "notes": "1. 修复隐藏后同一软件又新开窗口不跟着隐藏的问题：微信、企业微信、钉钉、飞书这类多进程软件新弹出的窗口现在也会自动藏好。\\n2. 新弹出的窗口还没来得及显示标题时也能认出来并隐藏，不再漏掉。\\n3. 还原时按原来的顺序恢复，个别新增窗口会一并还原。\\n4. 修复若干细节问题。",
-    "notesEn": "1. Fixed a case where a newly opened window of the same app was left visible after hiding: multi-process apps such as WeChat, WeCom, DingTalk and Feishu now hide their new windows too. 2. A new window is recognised and hidden even before it has a title. 3. Restore follows the previous order and picks up newly added windows as well. 4. Miscellaneous fixes."
+    "notes": "1. 隐藏后同一软件新开的窗口会自动跟着藏好，微信、企业微信、钉钉、飞书这类多进程软件也不例外。\\n2. 已经藏过的窗口被软件重新弹出时，会再次自动藏起。\\n3. 隐藏、还原热键响应更跟手，按一次即生效，不用反复按。\\n4. 修复若干细节问题。",
+    "notesEn": "1. Newly opened windows of the same app are hidden automatically after hiding, including multi-process apps such as WeChat, WeCom, DingTalk and Feishu. 2. A hidden window that the app pops back up is hidden again automatically. 3. Hide and restore hotkeys respond promptly and take effect on the first press. 4. Miscellaneous fixes."
   },
   "ad": {
     "enabled": "1",
