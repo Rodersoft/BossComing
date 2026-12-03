@@ -55,7 +55,7 @@
   },
   "policy": {
     "freeEnabled": "0",
-    "reg": "0",
+    "reg": "1",
     "priceText": "促销    9.9 元 / 年　｜　39 元永久使用",
     "priceTextEn": "",
     "contactText": "",
