@@ -4,13 +4,9 @@
 
 One hotkey hides every window you are working in; another brings them all back exactly where they were. Single portable exe: no installer, no runtime, no admin rights.
 
-
-
-![BossComing](index_1.8.4.png)
+![BossComing](index_1.8.5.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
-
-
 
 ## 下载
 
@@ -20,15 +16,11 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **GitHub 备用：** [https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe](https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe)
 
-**GitCode 备用：** [https://gitcode.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitcode.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
-
 **仓库：** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-当前版本：**1.8.4**
+当前版本：**1.8.5**
 
 ## 功能
-
-
 
 * **一键隐藏**：按隐藏热键，列表里所有程序的窗口一次消失，最小化的、缩在托盘的也一样处理。
 
@@ -72,15 +64,11 @@ One hotkey hides every window you are working in; another brings them all back e
 
 **GitHub mirror:** [https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe](https://github.com/Rodersoft/BossComing/releases/latest/download/BossComing.exe)
 
-**GitCode mirror:** [https://gitcode.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe](https://gitcode.com/Rodersoft/BossComing/releases/download/latest/BossComing.exe)
-
 **Repositories:** [Gitee](https://gitee.com/Rodersoft/BossComing) · [GitHub](https://github.com/Rodersoft/BossComing) · [GitCode](https://gitcode.com/Rodersoft/BossComing)
 
-Current version: **1.8.4**
+Current version: **1.8.5**
 
 ## Features
-
-
 
 * **Hide:** press the hide hotkey and every window of the listed programs disappears at once — minimized and tray-resident ones included.
 
