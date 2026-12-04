@@ -4,7 +4,7 @@
 
 One hotkey hides every window you are working in; another brings them all back exactly where they were. Single portable exe: no installer, no runtime, no admin rights.
 
-![BossComing](index_1.8.5.png)
+![BossComing](index.png)
 
 支持 Windows 10 / 11 64 位　・　Windows 10 / 11, 64-bit
 
